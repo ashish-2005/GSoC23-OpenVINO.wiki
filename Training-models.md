@@ -20,7 +20,7 @@ We used EfficientDet from Tensorflow's model garden. It is an open-source projec
 You can follow training code and steps [here](https://github.com/ashish-2005/GSoC23-OpenVINO/blob/master/training-notebooks/detector_training.ipynb).
 
 ### Training on custom data
-To train on your custom data all you need to do is to convert your data into supportable format ie. a CSV file with columns `'filename','width','height','class','xmin','ymin','xmax','ymax'` in same sequence. Rest of the code and step remains same as per the mentioned notebook.
+To train on your custom data all you need to do is to convert your data into supportable format ie. a CSV file with columns `'filename','width','height','class','xmin','ymin','xmax','ymax'` in same sequence. Rest of the code and steps remains same as per the above mentioned notebook.
 
 ## Segmentor Training
 
@@ -34,4 +34,4 @@ You can follow the training code and steps [here](https://github.com/ashish-2005
 
 ### Training on custom data
 Since most metres have different shapes, sizes, and features, it's recommended to retrain the model with your own dataset featuring your type of metres.\
-To train on you custom data all you need are two directories containing images and segmentation maps separately. Then convert them to data with `load_image` function. The Rest of the code and steps remain the same as per the mentioned notebook.
+To train on you custom data all you need are two directories containing images and segmentation maps/annotation maps separately. Then convert them to data with `load_image` function. The Rest of the code and steps remain the same as per the above mentioned notebook.
