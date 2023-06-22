@@ -39,8 +39,9 @@ Once we get the segmentation map last thing to do is to calculate reading with t
 <img src="https://github.com/ashish-2005/GSoC23-OpenVINO/assets/71766106/aefa1f37-5eb9-45f5-a3fd-dce533719abc" width=70%/>
 </p>
 
-### References
+## References
 
 * [1] EfficientDet: Scalable and Efficient Object Detection (2020)
 * [2] Comparison of Deep-Learning-Based Segmentation Models: Using Top View Person Images (2020)
+* [3] Automatic Meter Reading from UAV Inspection Photos in the Substation by Combining YOLOv5s and DeeplabV3+, 2022.
 
