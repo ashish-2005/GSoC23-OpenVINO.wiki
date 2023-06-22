@@ -8,5 +8,5 @@ Meter reading is an extremely important task that is widely used in real life . 
 At present, traditional meters with scales and pointers are still commonly used in the substation environment. In the actual application environment, the traditional manual counting not only involves many human factors, but also is easily disturbed by the environment and has the danger of an electric shock. With the gradual promotion of unattended substations, inspection robots or UAVs equipped with automatic meter identification technology have been widely used. Therefore, the realisation of intelligent reading of meters by the computer vision method has become a research hotspot.
 
 
-### Refrence
+### Reference
 * Automatic Meter Reading from UAV Inspection Photos in the Substation by Combining YOLOv5s and DeeplabV3+, 2022.
