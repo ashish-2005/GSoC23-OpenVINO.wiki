@@ -1,5 +1,3 @@
-# Table of Contents
-
 * [Home](.)
 * PART I
     * [Industrial Meter Reading](./Industrial-Meter-Reading)
