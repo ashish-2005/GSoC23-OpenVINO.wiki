@@ -1,7 +1,14 @@
 # High-level Performance Hints
 
-![Screenshot from 2023-08-23 21-20-48](https://github.com/ashish-2005/GSoC23-OpenVINO/assets/71766106/79bd9b4c-ce23-41c5-bbf4-27df840f4dd5)
+```python
+detector = core.compile_model(model = detector_ir,
+                              device_name = 'CPU',
+                              config = {"PERFORMANCE_HINT":"LATENCY","NUM_STREAMS":3, 'INFERENCE_NUM_THREADS':6, 'AFFINITY':'NUMA'})
+segmentor = core.compile_model(model = segmentor_ir,
+                               device_name = 'CPU',
+                               config = {"PERFORMANCE_HINT":"LATENCY","NUM_STREAMS":3, 'INFERENCE_NUM_THREADS':6, 'AFFINITY':'NUMA'})
 
+```
 
 Even though all [supported devices](https://docs.openvino.ai/2023.0/openvino_docs_OV_UG_Working_with_devices.html) in OpenVINO™ offer low-level performance settings, utilizing them is not recommended outside of very few cases. The preferred way to configure performance in OpenVINO Runtime is using performance hints. This is a future-proof solution fully compatible with the [automatic device selection inference mode](https://docs.openvino.ai/2023.0/openvino_docs_OV_UG_supported_plugins_AUTO.html) and designed with portability in mind.
 
