@@ -20,8 +20,6 @@ While an application is free to create more requests if needed (for example to s
 
 ## Results
 
-<b style="font-weight:normal;" id="docs-internal-guid-82b340e1-7fff-b7fc-c8df-4736166e60d8">
-
 Configuration | Number of inference requests | FPS achieved (avg)
 -- | -- | --
 Performance Hint : Throughput | 4 for each model | 7.5879
@@ -29,7 +27,6 @@ Performance Hint : Latency | 4 for each model | 7.6491
 Streams : 6Threads : 8Affinity : NUMA | 4 for each model | 9.4229
 Performance Hint : LatencyMulti-Stream | 4 for each model | 10.077
 
-</b>
 
 (***all the result were calculated on CPU with 6 cores***)
 
