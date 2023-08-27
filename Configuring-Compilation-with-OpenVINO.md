@@ -20,12 +20,17 @@ While an application is free to create more requests if needed (for example to s
 
 ## Results
 
+<b style="font-weight:normal;" id="docs-internal-guid-82b340e1-7fff-b7fc-c8df-4736166e60d8">
+
 Configuration | Number of inference requests | FPS achieved (avg)
 -- | -- | --
-Performance Hint : Latency | 2 for each model | 1.1880
-Streams : 2 + Threads : 6 + Affinity : NUMA | 4 for each model | 1.2124
-Performance Hint : Latency + Multi-Threading | 4 for each model | 1.2516
+Performance Hint : Throughput | 4 for each model | 7.5879
+Performance Hint : Latency | 4 for each model | 7.6491
+Streams : 6Threads : 8Affinity : NUMA | 4 for each model | 9.4229
+Performance Hint : LatencyMulti-Stream | 4 for each model | 10.077
 
-(***all the result were calculated on CPU with 6 cores only***)
+</b>
+
+(***all the result were calculated on CPU with 6 cores***)
 
 For more information visit, [OpenVINO Docs](https://docs.openvino.ai/2023.0/openvino_docs_OV_UG_Performance_Hints.html) .
